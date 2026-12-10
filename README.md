@@ -2,7 +2,7 @@
 ## Date:
 17/11/2026
 ## AIM:
-To develop a simple webserver to serve html pages and display the Windows Specifications of your Laptop.
+To develop a simple webserver to serve html pages and display the Windows Specifications of your Laptop. 
 
 ## DESIGN STEPS:
 ### Step 1: 
